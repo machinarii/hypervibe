@@ -1,4 +1,4 @@
-<img src="banner.png" alt="HyperVibe — a walkie-talkie for Claude Code">
+<img src="banner.png" width="100%" alt="HyperVibe: a marble hand holding a slim remote-like slate on a seaside terrace at golden hour. One hand. Full control.">
 
 # HyperVibe V0.1
 
